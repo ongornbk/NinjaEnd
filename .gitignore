@@ -1,33 +1,47 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ipch
+ipch/
+
+# GitHub Copilot - local files
+.copilot/
+
 # Prerequisites
 *.d
 
-# Compiled Object files
+# Compiled object files
 *.slo
 *.lo
 *.o
 *.obj
 
-# Precompiled Headers
+# Precompiled headers
 *.gch
 *.pch
 
 # Linker files
 *.ilk
+*.exp
+*.iobj
+*.ipdb
 
-# Debugger Files
+# Debug information
 *.pdb
+*.dwo
 
-# Compiled Dynamic libraries
+# Compiled dynamic libraries
 *.so
+*.so.*
 *.dylib
 *.dll
-*.so.*
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
+# Compiled static libraries
 *.lai
 *.la
 *.a
@@ -41,28 +55,77 @@
 # Build directories
 [Bb]uild/
 [Bb]uild-*/
+[Dd]ebug/
+[Rr]elease/
+[Rr]elWithDebInfo/
+[Mm]inSizeRel/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
 cmake-build-*/
+
+# MSBuild generated files
+*.tlog
+*.lastbuildstate
+*.recipe
+*.idb
+*.res
 
 # CMake generated files
 CMakeFiles/
 CMakeCache.txt
+CMakeUserPresets.json
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
+Makefile
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+.qmake.stash
+.qmake.cache
+
+# Dear ImGui local settings
+imgui.ini
+
+# vcpkg
+vcpkg_installed/
+vcpkg-export-*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 
 # Temporary files
 *.tmp
 *.log
 *.bak
 *.swp
+*.old
 
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
+# Test output and cache
 Testing/
 .cache/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
